@@ -5,14 +5,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mini e-comm</title>
+    <!-- 1. Add bootstrap classes -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" />
+    <!-- 2. Add bootstrap icons -->
     <link rel="stylesheet" href="./assets/bootstrap-icons/font/bootstrap-icons.min.css" />
     <link rel="stylesheet" href="./assets/style.css" />
+
+    <!-- 3. Include Bootstrap Javascript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
 </head>
 
 <body class="container">
 
+    <!-- The shopping Cart -->
     <div class="offcanvas offcanvas-end" tabindex="-1" id="shopping-cart" aria-labelledby="offcanvasRightLabel">
         <div class="offcanvas-header">
             <h5 class="offcanvas-title" id="offcanvasRightLabel">Shopping Cart</h5>
@@ -22,10 +27,12 @@
             All items in the cart
         </div>
     </div>
+    <!-- End of shopping Cart -->
 
     <header class="py-3 border-bottom">
         <h1>mini e-comm</h1>
         <div>
+            <!-- Shopping Cart Button -->
             <button class="btn" data-bs-toggle="offcanvas" data-bs-target="#shopping-cart">
                 <i class="bi bi-cart"></i> Cart <span class="badge text-bg-danger">2</span>
             </button>
@@ -45,10 +52,12 @@
                 </select>
             </div>
 
-            <div>
+            <div class="ms-auto">
+
+                <!-- Add Item Modal trigger -->
                 <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#addItemModal">Add Item</button>
 
-                <!-- Modal -->
+                <!-- Add Item Modal -->
                 <div class="modal fade" id="addItemModal" data-bs-backdrop="static" data-bs-keyboard="false"
                     tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
                     <div class="modal-dialog">
@@ -86,7 +95,7 @@
                 </div>
             </div>
 
-            <div class="ms-auto">
+            <div>
                 <button class="btn"><i class="bi bi-list"></i></button>
             </div>
         </section>
